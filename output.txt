@@ -1,0 +1,58 @@
+{
+  "files": 10215,
+  "nodes": 321477,
+  "edges": 389176,
+  "by_source": {
+    "treesitter": 4923,
+    "ctags": 326,
+    "chunks": 4966
+  }
+}
+
+Extraction completed in 50.11s
+
+Loading graph...
+  321477 nodes, 389176 edges
+Building NetworkX graph...
+  320440 nx-nodes, 389176 nx-edges
+Running PageRank (damping=0.85, max_iter=100)...
+
+Top 20 nodes by PageRank:
+         score     pct  kind          type                            name
+  ------------  ------  ------------  ------------------------------  ----
+    0.00002651   100.0  definition    preproc_function_def            FIX
+    0.00002121   100.0  definition    preproc_function_def            MKMPCTAG
+    0.00001637   100.0  definition    function_declarator             mxf_resolve_strong_ref
+    0.00001459   100.0  definition    preproc_function_def            SWS_MASK
+    0.00001438   100.0  definition    function_declarator             ctx_to_m2mctx
+    0.00001316   100.0  definition    function_declarator             TX_TAB
+    0.00001144   100.0  definition    preproc_function_def            FDKDEC_VER_AT_LEAST
+    0.00001041   100.0  definition    function_declarator             buf_to_m2mctx
+    0.00000934   100.0  definition    function_declarator             pullup_lock_buffer
+    0.00000930   100.0  definition    function_declarator             get_heif_item
+    0.00000928   100.0  definition    preproc_function_def            SWS_MASK_OFF
+    0.00000899   100.0  definition    function_declarator             av_normalize_sf_ieee754
+    0.00000859   100.0  definition    function_declarator             av_bsf_iterate
+    0.00000848   100.0  definition    preproc_function_def            FDKENC_VER_AT_LEAST
+    0.00000825   100.0  definition    function_declarator             ipt2rgb
+    0.00000815   100.0  definition    function_declarator             av_dict_iterate
+    0.00000812   100.0  definition    function_declarator             TX_NAME
+    0.00000810   100.0  definition    function_declarator             AddRef
+    0.00000808   100.0  definition    function_declarator             mxf_get_codec_ul
+    0.00000805   100.0  definition    function_declarator             av_frame_side_data_desc
+
+Wrote ranked graph → stats_ranked.json (Took 6.13s)
+
+Loading stats_ranked.json...
+  320440 nodes, 389176 edges
+  Wiping existing graph...
+  Done.
+Creating schema...
+Received notification from DBMS server: <GqlStatusObject gql_status='01N00', status_description='warn: feature deprecated. CALL subquery without a variable scope clause is deprecated. Use CALL (n) { ... }', position=<SummaryInputPosition line=1, column=11, offset=10>, raw_classification='DEPRECATION', classification=<NotificationClassification.DEPRECATION: 'DEPRECATION'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'DEPRECATION', '_severity': 'WARNING', '_position': {'offset': 10, 'line': 1, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'MATCH (n) CALL { WITH n DETACH DELETE n } IN TRANSACTIONS OF 10000 ROWS'
+  Schema ready (constraints + indexes)
+Ingesting nodes...
+  Nodes: 320440 ingested                              ██████] 100.0%  324/324
+Ingesting edges...
+  Edges: 389176 ingested                              ██████] 100.0%  391/391
+
+Done. Open http://localhost:7474 to browse. (Took 27.83s)

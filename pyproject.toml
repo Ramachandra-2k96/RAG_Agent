@@ -1,0 +1,15 @@
+[project]
+name = "rag-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "neo4j>=6.1.0",
+    "networkx>=3.6.1",
+    "numpy>=2.4.4",
+    "pygments>=2.20.0",
+    "scipy>=1.17.1",
+    "tree-sitter==0.21.3",
+    "tree-sitter-languages>=1.10.2",
+]
